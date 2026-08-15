@@ -1,0 +1,23 @@
+[project]
+name = "cvc-mcp"
+version = "0.1.0"
+description = "MCP server for CVC Exchange (search.cvc.edu) — find online courses across all California community colleges"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["mcp>=1.2.0"]
+keywords = ["mcp", "cvc", "cvc-exchange", "california", "community-college", "cross-enrollment", "cccapply"]
+
+[project.urls]
+Repository = "https://github.com/mhadifilms/cvc-mcp"
+Issues = "https://github.com/mhadifilms/cvc-mcp/issues"
+
+[project.scripts]
+cvc-mcp = "cvc_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cvc_mcp"]
